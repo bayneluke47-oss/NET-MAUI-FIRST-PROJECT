@@ -3,12 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\delet\\source\\repos\\Notes\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\notepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\notepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\delet\\.nuget\\packages\\microsoft.extensions.logging.debug\\10.0.0\\PACKAGE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\notepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\notepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -19,12 +22,12 @@
       "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\notepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\notepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\notepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\notepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\delet\\source\\repos\\notes\\notes\\notes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -46,7 +49,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 463,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -54,7 +57,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "PACKAGE.md",
+              "DocumentMoniker": "C:\\Users\\delet\\.nuget\\packages\\microsoft.extensions.logging.debug\\10.0.0\\PACKAGE.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.extensions.logging.debug\\10.0.0\\PACKAGE.md",
+              "ToolTip": "C:\\Users\\delet\\.nuget\\packages\\microsoft.extensions.logging.debug\\10.0.0\\PACKAGE.md [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.extensions.logging.debug\\10.0.0\\PACKAGE.md [Read Only]",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-26T07:52:24.963Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\App.xaml",
               "RelativeDocumentMoniker": "Notes\\App.xaml",
@@ -62,11 +86,12 @@
               "RelativeToolTip": "Notes\\App.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-24T17:35:32.454Z"
+              "WhenOpened": "2026-12-24T17:35:32.454Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "AppShell.xaml",
               "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\AppShell.xaml",
               "RelativeDocumentMoniker": "Notes\\AppShell.xaml",
@@ -79,25 +104,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "NotePage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\NotePage.xaml.cs",
               "RelativeDocumentMoniker": "Notes\\NotePage.xaml.cs",
               "ToolTip": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\NotePage.xaml.cs",
               "RelativeToolTip": "Notes\\NotePage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-26T06:41:34.724Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "NotePage.xaml",
               "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\NotePage.xaml",
               "RelativeDocumentMoniker": "Notes\\NotePage.xaml",
-              "ToolTip": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\NotePage.xaml*",
-              "RelativeToolTip": "Notes\\NotePage.xaml*",
+              "ToolTip": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\NotePage.xaml",
+              "RelativeToolTip": "Notes\\NotePage.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-26T06:39:58.647Z",
@@ -105,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\MainPage.xaml",
               "RelativeDocumentMoniker": "Notes\\MainPage.xaml",
@@ -118,7 +143,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
+              "Title": "Notes",
+              "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\Notes.csproj",
+              "RelativeDocumentMoniker": "Notes\\Notes.csproj",
+              "ToolTip": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\Notes.csproj",
+              "RelativeToolTip": "Notes\\Notes.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-24T16:12:29.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AboutPage.xaml",
+              "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\AboutPage.xaml",
+              "RelativeDocumentMoniker": "Notes\\AboutPage.xaml",
+              "ToolTip": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\AboutPage.xaml",
+              "RelativeToolTip": "Notes\\AboutPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-24T06:10:52.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Notes.csproj",
               "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\Notes.csproj",
               "RelativeDocumentMoniker": "Notes\\Notes.csproj",
@@ -130,18 +179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Notes",
-              "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\Notes.csproj",
-              "RelativeDocumentMoniker": "Notes\\Notes.csproj",
-              "ToolTip": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\Notes.csproj",
-              "RelativeToolTip": "Notes\\Notes.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-24T16:12:29.565Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "AboutPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\AboutPage.xaml.cs",
               "RelativeDocumentMoniker": "Notes\\AboutPage.xaml.cs",
@@ -150,18 +188,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T06:11:31.411Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AboutPage.xaml",
-              "DocumentMoniker": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\AboutPage.xaml",
-              "RelativeDocumentMoniker": "Notes\\AboutPage.xaml",
-              "ToolTip": "C:\\Users\\delet\\source\\repos\\Notes\\Notes\\AboutPage.xaml",
-              "RelativeToolTip": "Notes\\AboutPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-24T06:10:52.155Z"
             }
           ]
         },
