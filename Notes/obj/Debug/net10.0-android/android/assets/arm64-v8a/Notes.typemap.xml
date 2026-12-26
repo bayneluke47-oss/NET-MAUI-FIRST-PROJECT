@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="Notes" mvid="e86b188d27d34e7e9722b35a4784f4d1">
+<api type="debug" assembly-name="Notes" mvid="1a2d80bb92ec4fbfb2e13502e2730ab2">
   <java-to-managed>
     <entry java-name="crc64a40343abac877f5d/MainActivity" managed-name="Notes.MainActivity, Notes" managed-type-token-id="33554443" />
     <entry java-name="crc64a40343abac877f5d/MainApplication" managed-name="Notes.MainApplication, Notes" managed-type-token-id="33554444" />
